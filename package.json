@@ -26,7 +26,9 @@
 		"i": "^0.3.7",
 		"sass": "^1.63.4",
 		"style-loader": "^3.3.3",
-		"webpack-stream": "^7.0.0"
+		"webpack-stream": "^7.0.0",
+		"decode-uri-component": "file:tools/decode-uri-component-cjs",
+		"domutils": "file:tools/domutils-cjs"
 	},
 	"babel": {
 		"presets": [
@@ -40,6 +42,14 @@
 		"swiper": "^12.1.2"
 	},
 	"overrides": {
-		"http-cache-semantics": "4.3.0"
+		"http-cache-semantics": "4.3.0",
+		"execa@0.7.0": {
+			"cross-spawn": "^6.0.8"
+		},
+		"domutils": "$domutils",
+		"decode-uri-component": "$decode-uri-component"
+	},
+	"engines": {
+		"node": "^20.19.0 || >=22.13.0"
 	}
 }

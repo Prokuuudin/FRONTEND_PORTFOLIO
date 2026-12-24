@@ -24,7 +24,6 @@
 		"gulp-webp-css": "^1.1.0",
 		"gulp-webp-html": "^1.0.2",
 		"i": "^0.3.7",
-		"npm": "^9.7.2",
 		"sass": "^1.63.4",
 		"style-loader": "^3.3.3",
 		"webpack-stream": "^7.0.0"
@@ -39,5 +38,8 @@
 	],
 	"dependencies": {
 		"swiper": "^12.1.2"
+	},
+	"overrides": {
+		"http-cache-semantics": "4.3.0"
 	}
 }
